@@ -1,0 +1,73 @@
+# .gitignore - I-Gym
+
+# Backend Laravel
+/backend/vendor
+/backend/.env
+/backend/.env.local
+/backend/.env.*.php
+/backend/.env.php
+/backend/.DS_Store
+/backend/Thumbs.db
+/backend/bootstrap/cache/*
+!/backend/bootstrap/cache/.gitkeep
+/backend/storage/logs/*
+!/backend/storage/logs/.gitkeep
+/backend/storage/app/qrcodes/*
+!/backend/storage/app/qrcodes/.gitkeep
+/backend/storage/app/products/*
+!/backend/storage/app/products/.gitkeep
+/backend/storage/framework/cache/*
+!/backend/storage/framework/cache/.gitkeep
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitkeep
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitkeep
+/backend/.vscode
+/backend/.idea
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Frontend React
+/frontend/node_modules
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/dist
+/frontend/build
+/frontend/.DS_Store
+/frontend/Thumbs.db
+/frontend/.vscode
+/frontend/.idea
+/frontend/npm-debug.log
+/frontend/yarn-error.log
+/frontend/.eslintcache
+
+# System files
+.DS_Store
+Thumbs.db
+.tmp
+*.log
+*.log.*
+
+# IDE & Editors
+.idea/
+.vscode/
+.sublime-project
+.sublime-workspace
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Root
+/.env
+/.env.local

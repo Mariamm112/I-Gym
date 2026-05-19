@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Styles for I-Gym */
+
+:root {
+  --color-dark: #1a1a1a;
+  --color-anthracite: #2d2d2d;
+  --color-lime: #00ff00;
+  --color-neon-green: #39ff14;
+  --color-electric-blue: #0099ff;
+  --color-orange: #ff6600;
+  --color-red: #ff3333;
+  --color-white: #ffffff;
+  --color-light-gray: #f5f5f5;
+}
+
+* {
+  @apply transition-colors duration-200;
+}
+
+body {
+  @apply bg-gray-900 text-white font-sans;
+  background-color: var(--color-dark);
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-semibold transition-colors;
+  background-color: var(--color-lime);
+  color: var(--color-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-neon-green);
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition-colors;
+  background-color: var(--color-electric-blue);
+}
+
+.btn-danger {
+  @apply px-4 py-2 bg-red-500 hover:bg-red-600 text-white rounded-lg font-semibold transition-colors;
+  background-color: var(--color-red);
+}
+
+.badge {
+  @apply inline-block px-3 py-1 rounded-full text-sm font-semibold;
+}
+
+.badge-success {
+  @apply bg-green-100 text-green-800;
+}
+
+.badge-warning {
+  @apply bg-orange-100 text-orange-800;
+}
+
+.badge-danger {
+  @apply bg-red-100 text-red-800;
+}
+
+.card {
+  @apply bg-gray-800 rounded-lg shadow-lg p-6;
+  background-color: var(--color-anthracite);
+}
+
+.input-field {
+  @apply w-full px-4 py-2 rounded-lg bg-gray-700 text-white border-2 border-transparent focus:border-green-500 focus:outline-none;
+}
+
+.text-lime {
+  color: var(--color-lime);
+}
+
+.text-electric-blue {
+  color: var(--color-electric-blue);
+}
